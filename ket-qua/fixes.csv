@@ -1,0 +1,4 @@
+op,seq,track,a1,a2,a3,a4
+delete_label,sequence_03,1293,20,33,,
+delete_label,sequence_04,1201,8,12,,
+delete_label,sequence_04,1242,16,21,,
