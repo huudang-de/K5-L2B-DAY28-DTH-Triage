@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: DTH
+- Mã nhóm dùng cho evalkit và giao diện: `K5-L2B-DTH`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Hữu Đăng | 2A202603300 | P3 + P5 · Trưởng sửa nhãn kiêm Điều phối | Giữ giờ, kiểm mốc nộp & tag (`fixes-d28`, `nop-d28`), giữ quy tắc bảo mật, giữ `TEAM.md`; dẫn T5 (90–110′), giữ `ket-qua/fixes.csv` (≤ 30 thao tác kèm bằng chứng LiDAR); phân loại 10 episode (21–30) và phản biện chéo ≥ 5 episode ở T4. |
+| Vũ Hữu Hưng | 2A202603306 | P1 · Trưởng đánh giá | Dẫn T2–T3 (10–45′), chạy `evalkit`, giữ `ket-qua/metrics_repro.md` và `ket-qua/slices.md` (đủ tử số và mẫu số), tính Recall có trọng số theo class; phân loại 10 episode (1–10) và phản biện chéo ≥ 5 episode ở T4. |
+| Nguyễn Văn Hùng | 2A202603295 | P2 · Trưởng phân loại | Dẫn T4 (45–90′), xuất `ket-qua/sample40.json`, điều phối & hợp nhất `ket-qua/triage.json` (đủ 40/40 đã gán, mỗi `evidence` có số); phân loại 10 episode (11–20) và phản biện chéo ≥ 5 episode ở T4. |
+| Bạch Đăng Ngọc Tuấn | 2A202603314 | P4 · Trưởng báo cáo | Dẫn T6 (110–135′), giữ `report/team/group_report.md`, `ket-qua/decision.md`, `ket-qua/present.pdf`; trình bày 6′; phân loại 10 episode (31–40) và phản biện chéo ≥ 5 episode ở T4. |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
